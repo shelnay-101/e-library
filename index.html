@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>หน้าแรก Home - Library concept (unofficial)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+<div class="notice">Redesign concept for study only. Not the official Siam University website.</div>
+<header><div class="wrap"><strong>ห้องสมุด · Library (concept)</strong><nav aria-label="Main"><a href="index.html" aria-current="page">หน้าแรก Home</a><a href="databases.html">ฐานข้อมูล Databases</a><a href="resources.html">ทรัพยากร Resources</a><a href="services.html">บริการ Services</a><a href="about.html">เกี่ยวกับ About</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap"><h1>ค้นหาแหล่งความรู้ · Find your sources</h1><form action="https://scholar.google.com/scholar" method="get" role="search">
+    <input type="search" name="q" required aria-label="Search Google Scholar" placeholder="ค้นบทความ / Search articles on Google Scholar">
+    <button type="submit">ค้นหา Search</button>
+  </form>
+  <div class="quick">
+    <a href="https://e-library.siam.edu/opac/">ค้นหาหนังสือ Book catalogue</a>
+    <a href="https://e-research.siam.edu">งานวิจัย ม.สยาม e-Research</a>
+    <a href="https://e-library.siam.edu/services/">บริการ Services</a>
+    <a href="https://e-library.siam.edu/wp-content/uploads/2026/05/Opening-Hours-2026-Library-and-Information-Resources-Center.jpg">เวลาเปิด-ปิด Opening hours</a>
+  </div></div></div>
+<section><div class="wrap"><input id="filter" type="search" aria-label="Filter this page" placeholder="พิมพ์เพื่อกรอง / Type to filter"><p id="status" role="status"></p><div id="content" class="grid"></div></div></section>
+</main>
+<footer><div class="wrap"><a href="https://e-library.siam.edu/">เว็บไซต์จริง Official library website</a></div></footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+[
+ {
+  "page": "databases",
+  "section": "สหสาขา Multidisciplinary",
+  "title": "EBSCOhost",
+  "url": "https://e-library.siam.edu/ebsco-host/",
+  "sort": 1
+ },
+ {
+  "page": "databases",
+  "section": "สหสาขา Multidisciplinary",
+  "title": "ScienceDirect",
+  "url": "https://www.sciencedirect.com/browse/journals-and-books",
+  "sort": 2
+ },
+ {
+  "page": "databases",
+  "section": "สหสาขา Multidisciplinary",
+  "title": "SAGE Journals",
+  "url": "https://journals.sagepub.com/",
+  "sort": 3
+ },
+ {
+  "page": "databases",
+  "section": "สหสาขา Multidisciplinary",
+  "title": "ProQuest",
+  "url": "https://www.proquest.com",
+  "sort": 4
+ },
+ {
+  "page": "databases",
+  "section": "สหสาขา Multidisciplinary",
+  "title": "Project MUSE",
+  "url": "https://muse.jhu.edu/",
+  "sort": 5
+ },
+ {
+  "page": "databases",
+  "section": "วิทยาศาสตร์สุขภาพ Health sciences",
+  "title": "UpToDate",
+  "url": "https://www.uptodate.com/contents/search",
+  "sort": 6
+ },
+ {
+  "page": "databases",
+  "section": "วิทยาศาสตร์สุขภาพ Health sciences",
+  "title": "AccessMedicine",
+  "url": "https://e-library.siam.edu/accessmedicine/",
+  "sort": 7
+ },
+ {
+  "page": "databases",
+  "section": "วิทยาศาสตร์สุขภาพ Health sciences",
+  "title": "PubMed",
+  "url": "https://www.ncbi.nlm.nih.gov/pubmed",
+  "sort": 8
+ },
+ {
+  "page": "databases",
+  "section": "วิทยาศาสตร์สุขภาพ Health sciences",
+  "title": "JAMA Network",
+  "url": "https://jamanetwork.com/",
+  "sort": 9
+ },
+ {
+  "page": "databases",
+  "section": "วิทยาศาสตร์สุขภาพ Health sciences",
+  "title": "BMJ Open",
+  "url": "https://bmjopen.bmj.com/",
+  "sort": 10
+ },
+ {
+  "page": "databases",
+  "section": "วิทย์และวิศวะ Science and engineering",
+  "title": "IEEE (open access)",
+  "url": "https://ieeexplore.ieee.org/browse/periodicals/title?fullOA=true",
+  "sort": 11
+ },
+ {
+  "page": "databases",
+  "section": "วิทย์และวิศวะ Science and engineering",
+  "title": "IOPscience",
+  "url": "https://iopscience.iop.org/",
+  "sort": 12
+ },
+ {
+  "page": "databases",
+  "section": "วิทย์และวิศวะ Science and engineering",
+  "title": "ACS Open Science",
+  "url": "https://acsopenscience.org/",
+  "sort": 13
+ },
+ {
+  "page": "databases",
+  "section": "วิทย์และวิศวะ Science and engineering",
+  "title": "World Scientific",
+  "url": "https://www.worldscientific.com/",
+  "sort": 14
+ },
+ {
+  "page": "databases",
+  "section": "วิทยานิพนธ์ Theses",
+  "title": "ThaiLIS TDC",
+  "url": "https://tdc.thailis.or.th/tdc/basic.php",
+  "sort": 15
+ },
+ {
+  "page": "databases",
+  "section": "วิทยานิพนธ์ Theses",
+  "title": "CMU e-Theses",
+  "url": "http://library.cmu.ac.th/digital_collection/etheses/",
+  "sort": 16
+ },
+ {
+  "page": "databases",
+  "section": "วิทยานิพนธ์ Theses",
+  "title": "OhioLINK ETD",
+  "url": "https://etd.ohiolink.edu",
+  "sort": 17
+ },
+ {
+  "page": "databases",
+  "section": "วิทยานิพนธ์ Theses",
+  "title": "Open Dissertations",
+  "url": "https://biblioboard.com/opendissertations",
+  "sort": 18
+ },
+ {
+  "page": "databases",
+  "section": "เปิดให้ใช้ฟรี Open access",
+  "title": "DOAJ",
+  "url": "https://www.doaj.org/",
+  "sort": 19
+ },
+ {
+  "page": "databases",
+  "section": "เปิดให้ใช้ฟรี Open access",
+  "title": "DOAB",
+  "url": "https://www.doabooks.org/",
+  "sort": 20
+ },
+ {
+  "page": "databases",
+  "section": "เปิดให้ใช้ฟรี Open access",
+  "title": "PLOS",
+  "url": "https://www.plos.org/",
+  "sort": 21
+ },
+ {
+  "page": "databases",
+  "section": "เปิดให้ใช้ฟรี Open access",
+  "title": "ERIC (education)",
+  "url": "https://eric.ed.gov/",
+  "sort": 22
+ },
+ {
+  "page": "databases",
+  "section": "เปิดให้ใช้ฟรี Open access",
+  "title": "ThaiJO",
+  "url": "https://www.tci-thaijo.org/",
+  "sort": 23
+ },
+ {
+  "page": "resources",
+  "section": "ยืม E-Books · Borrow e-books",
+  "title": "CU-eLibrary",
+  "url": "https://elibrary-siamu.cu-elibrary.com/",
+  "sort": 24
+ },
+ {
+  "page": "resources",
+  "section": "ยืม E-Books · Borrow e-books",
+  "title": "SE-ED E-Library",
+  "url": "https://se-ed.belib.app/bookdose-cc/home",
+  "sort": 25
+ },
+ {
+  "page": "resources",
+  "section": "ยืม E-Books · Borrow e-books",
+  "title": "Publication Finder",
+  "url": "https://publications.ebsco.com/?custId=s3576028&groupId=main&profileId=pfui",
+  "sort": 26
+ },
+ {
+  "page": "resources",
+  "section": "ตรวจสอบวารสาร Check a journal",
+  "title": "SJR (Quartile)",
+  "url": "https://www.scimagojr.com/",
+  "sort": 27
+ },
+ {
+  "page": "resources",
+  "section": "ตรวจสอบวารสาร Check a journal",
+  "title": "TCI (Tier)",
+  "url": "https://tci-thailand.org/journal_list",
+  "sort": 28
+ },
+ {
+  "page": "resources",
+  "section": "ตรวจสอบวารสาร Check a journal",
+  "title": "Scopus",
+  "url": "https://www.scopus.com/home.uri",
+  "sort": 29
+ },
+ {
+  "page": "resources",
+  "section": "เขียนและอ้างอิง Write and cite",
+  "title": "Zotero Handbook",
+  "url": "https://e-library.siam.edu/wp-content/uploads/2025/04/Zotero-Handbook-1.pdf",
+  "sort": 30
+ },
+ {
+  "page": "resources",
+  "section": "เขียนและอ้างอิง Write and cite",
+  "title": "SciSpace",
+  "url": "https://scispace.com/",
+  "sort": 31
+ },
+ {
+  "page": "resources",
+  "section": "เขียนและอ้างอิง Write and cite",
+  "title": "Grammarly",
+  "url": "https://www.grammarly.com/",
+  "sort": 32
+ },
+ {
+  "page": "resources",
+  "section": "ตัวตนนักวิจัย Researcher ID",
+  "title": "สมัคร ORCID",
+  "url": "https://orcid.org/",
+  "sort": 33
+ },
+ {
+  "page": "resources",
+  "section": "ตัวตนนักวิจัย Researcher ID",
+  "title": "Google Scholar",
+  "url": "https://scholar.google.com/",
+  "sort": 34
+ },
+ {
+  "page": "home",
+  "section": "หนังสือแนะนำ New books",
+  "title": "Ganong’s Review of Medical Physiology",
+  "url": "https://e-library.siam.edu/ganongs-review-of-medical-physiology/",
+  "sort": 35
+ },
+ {
+  "page": "home",
+  "section": "หนังสือแนะนำ New books",
+  "title": "Risk Management and Financial Institutions",
+  "url": "https://e-library.siam.edu/risk-management-and-financial-institutions/",
+  "sort": 36
+ },
+ {
+  "page": "home",
+  "section": "หนังสือแนะนำ New books",
+  "title": "ดูทั้งหมด See all",
+  "url": "https://e-library.siam.edu/category/recommend/book-recommend/",
+  "sort": 37
+ },
+ {
+  "page": "home",
+  "section": "ข่าวและกิจกรรม News",
+  "title": "SIAM OPEN HOUSE & BOOK FAIR 2026",
+  "url": "https://e-library.siam.edu/siam-open-house-book-fair-2026/",
+  "sort": 38
+ },
+ {
+  "page": "home",
+  "section": "ข่าวและกิจกรรม News",
+  "title": "TARO รักษ์โลก & SIAM ยั่งยืน",
+  "url": "https://e-library.siam.edu/taro-siam/",
+  "sort": 39
+ },
+ {
+  "page": "home",
+  "section": "หนังสือพิมพ์ Newspapers",
+  "title": "Bangkok Post",
+  "url": "https://www.bangkokpost.com",
+  "sort": 40
+ },
+ {
+  "page": "home",
+  "section": "หนังสือพิมพ์ Newspapers",
+  "title": "The Nation",
+  "url": "https://www.nationthailand.com/",
+  "sort": 41
+ },
+ {
+  "page": "home",
+  "section": "หนังสือพิมพ์ Newspapers",
+  "title": "ไทยรัฐ",
+  "url": "https://www.thairath.co.th/home",
+  "sort": 42
+ },
+ {
+  "page": "home",
+  "section": "หนังสือพิมพ์ Newspapers",
+  "title": "มติชน",
+  "url": "https://www.matichon.co.th",
+  "sort": 43
+ },
+ {
+  "page": "services",
+  "section": "สมาชิกและยืม-คืน Membership and loans",
+  "title": "คู่มือผู้ใช้บริการ User guide",
+  "url": "https://e-library.siam.edu/manual-library-siamu/",
+  "sort": 44
+ },
+ {
+  "page": "services",
+  "section": "สมาชิกและยืม-คืน Membership and loans",
+  "title": "สมัครสมาชิก Membership",
+  "url": "https://e-library.siam.edu/membership/",
+  "sort": 45
+ },
+ {
+  "page": "services",
+  "section": "สมาชิกและยืม-คืน Membership and loans",
+  "title": "ค้นหาหนังสือ OPAC",
+  "url": "https://e-library.siam.edu/opac/",
+  "sort": 46
+ },
+ {
+  "page": "services",
+  "section": "สมาชิกและยืม-คืน Membership and loans",
+  "title": "ยืม-คืน Circulation",
+  "url": "https://e-library.siam.edu/circulation-service/",
+  "sort": 47
+ },
+ {
+  "page": "services",
+  "section": "สมาชิกและยืม-คืน Membership and loans",
+  "title": "ยืมต่อและจองหนังสือ Self renew",
+  "url": "https://e-library.siam.edu/self-renew/",
+  "sort": 48
+ },
+ {
+  "page": "services",
+  "section": "สมาชิกและยืม-คืน Membership and loans",
+  "title": "Book Delivery",
+  "url": "https://e-library.siam.edu/book-delivery/",
+  "sort": 49
+ },
+ {
+  "page": "services",
+  "section": "สมาชิกและยืม-คืน Membership and loans",
+  "title": "ยืมระหว่างห้องสมุด Interlibrary loan",
+  "url": "https://e-library.siam.edu/eds-thaipul/",
+  "sort": 50
+ },
+ {
+  "page": "services",
+  "section": "สนับสนุนการเรียนและวิจัย Study and research",
+  "title": "เสนอซื้อหนังสือ Suggest a purchase",
+  "url": "https://e-library.siam.edu/suggestion-form-order/",
+  "sort": 51
+ },
+ {
+  "page": "services",
+  "section": "สนับสนุนการเรียนและวิจัย Study and research",
+  "title": "ขอสำเนาบทความ Article request",
+  "url": "https://e-library.siam.edu/e-request-form-research/",
+  "sort": 52
+ },
+ {
+  "page": "services",
+  "section": "สนับสนุนการเรียนและวิจัย Study and research",
+  "title": "จองห้องศึกษา Study room booking",
+  "url": "https://e-library.siam.edu/study-room-booking/",
+  "sort": 53
+ },
+ {
+  "page": "services",
+  "section": "สนับสนุนการเรียนและวิจัย Study and research",
+  "title": "การอ้างอิง APA 7",
+  "url": "https://e-library.siam.edu/reference-apa-7th-edition/",
+  "sort": 54
+ },
+ {
+  "page": "services",
+  "section": "สนับสนุนการเรียนและวิจัย Study and research",
+  "title": "คลังผลงานวิจัย Research repository",
+  "url": "https://e-library.siam.edu/researcher-data-archives-repository-service/",
+  "sort": 55
+ },
+ {
+  "page": "services",
+  "section": "สนับสนุนการเรียนและวิจัย Study and research",
+  "title": "อบรม Training",
+  "url": "https://e-library.siam.edu/training-service/",
+  "sort": 56
+ },
+ {
+  "page": "services",
+  "section": "สนับสนุนการเรียนและวิจัย Study and research",
+  "title": "บริการออนไลน์ Online services",
+  "url": "https://e-library.siam.edu/online-services/",
+  "sort": 57
+ },
+ {
+  "page": "services",
+  "section": "อื่น ๆ More",
+  "title": "Board Game",
+  "url": "https://e-library.siam.edu/board-game/",
+  "sort": 58
+ },
+ {
+  "page": "services",
+  "section": "อื่น ๆ More",
+  "title": "บริจาคหนังสือ Book donation",
+  "url": "https://e-library.siam.edu/bookdonate/",
+  "sort": 59
+ },
+ {
+  "page": "services",
+  "section": "อื่น ๆ More",
+  "title": "Green Digital Library",
+  "url": "https://e-library.siam.edu/green-digital-library/",
+  "sort": 60
+ }
+]
